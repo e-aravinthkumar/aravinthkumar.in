@@ -1,0 +1,10 @@
+// Cloudflare Workers static assets for aravinthkumar.in
+{
+  "name": "aravinth-profile",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
